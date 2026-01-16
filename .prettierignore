@@ -1,0 +1,10 @@
+node_modules
+.nuxt
+.output
+dist
+data
+coverage
+*.log
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
